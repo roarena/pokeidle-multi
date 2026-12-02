@@ -1,10 +1,23 @@
 # PokeIdle Multi
 
+**English** · [Português (Brasil)](README.pt-BR.md)
+
 A small Windows app that shows up to **4 [PokeIdle](https://pokeidle.io/app) game windows at once**, in a 2×2 grid,
 each logged in to a different account. Every slot is a separate browser profile, so logins are kept apart and
 remembered after a restart.
 
 It only **displays** the game. It does not click, play or automate anything.
+
+## Download
+
+**[⬇ Download PokeIdleMulti.exe](https://github.com/roarena/pokeidle-multi/releases/latest/download/PokeIdleMulti.exe)**
+(latest version, Windows 10/11 x64, about 50 MB)
+
+All versions and release notes are on the [Releases page](https://github.com/roarena/pokeidle-multi/releases).
+The current version is [v1.0.0](https://github.com/roarena/pokeidle-multi/releases/tag/v1.0.0).
+
+Windows SmartScreen may warn the first time you run it, because the exe isn't code-signed. Click
+**More info → Run anyway**, or [build it yourself](#build).
 
 ## Game rules: read this first
 
@@ -23,7 +36,7 @@ Use a different account in each slot.
 
 ## Usage
 
-1. Run `PokeIdleMulti.exe`. No install is needed.
+1. [Download](#download) and run `PokeIdleMulti.exe`. No install is needed.
 2. Log in to one account in each slot. Email/password, Google and Discord all work: Google and Discord open a
    popup window that closes itself after login.
 3. Each slot's header shows the logged-in account's nick (✓ nick), so you know which is which.
