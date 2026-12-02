@@ -8,6 +8,15 @@ logins ficam isolados e continuam salvos depois de reiniciar.
 
 Ele só **exibe** o jogo. Não clica, não joga e não automatiza nada.
 
+![PokeIdle Multi com 4 slots, tema escuro](docs/screenshots/pt-dark.png)
+
+<details>
+<summary>Tema claro</summary>
+
+![PokeIdle Multi com 4 slots, tema claro](docs/screenshots/pt-light.png)
+
+</details>
+
 ## Download
 
 **[⬇ Baixar PokeIdleMulti.exe](https://github.com/roarena/pokeidle-multi/releases/latest/download/PokeIdleMulti.exe)**

@@ -8,6 +8,15 @@ remembered after a restart.
 
 It only **displays** the game. It does not click, play or automate anything.
 
+![PokeIdle Multi with 4 slots, dark theme](docs/screenshots/en-dark.png)
+
+<details>
+<summary>Light theme</summary>
+
+![PokeIdle Multi with 4 slots, light theme](docs/screenshots/en-light.png)
+
+</details>
+
 ## Download
 
 **[⬇ Download PokeIdleMulti.exe](https://github.com/roarena/pokeidle-multi/releases/latest/download/PokeIdleMulti.exe)**
